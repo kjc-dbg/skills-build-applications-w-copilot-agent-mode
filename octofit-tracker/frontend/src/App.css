@@ -1,0 +1,41 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.app-header {
+  background: linear-gradient(120deg, #f6fbff 0%, #f3fff5 100%);
+  border: 1px solid #d7e7f3;
+  border-radius: 16px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.app-nav {
+  gap: 0.5rem;
+}
+
+.app-nav .nav-link {
+  color: #0b4f6c;
+  border: 1px solid #b9d8ea;
+  background: #ffffff;
+}
+
+.app-nav .nav-link.active {
+  background: #0b4f6c;
+  color: #ffffff;
+  border-color: #0b4f6c;
+}
+
+.app-main {
+  margin-bottom: 1rem;
+}
+
+.app-footer {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 0.875rem 1rem;
+}
