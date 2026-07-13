@@ -1,6 +1,6 @@
 import express from 'express';
 import db from './config/database.js';
-import { getApiBaseUrl } from './config/apiUrl.js';
+import { API_PORT, getApiBaseUrl } from './config/runtime.js';
 import { User } from './models/User.js';
 import { Team } from './models/Team.js';
 import { Activity } from './models/Activity.js';
@@ -8,7 +8,7 @@ import { Leaderboard } from './models/Leaderboard.js';
 import { Workout } from './models/Workout.js';
 
 const app = express();
-const port = Number(process.env.PORT) || 8000;
+const port = API_PORT;
 const apiBaseUrl = getApiBaseUrl();
 
 app.use(express.json());
