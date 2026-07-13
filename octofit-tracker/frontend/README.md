@@ -1,16 +1,34 @@
-# React + Vite
+# OctoFit Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This React 19 presentation tier uses `react-router-dom` and fetches backend API data from:
 
-Currently, two official plugins are available:
+- `/api/users/`
+- `/api/teams/`
+- `/api/activities/`
+- `/api/leaderboard/`
+- `/api/workouts/`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Required environment variable
 
-## React Compiler
+Define `VITE_CODESPACE_NAME` for Codespaces API routing.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Create `.env.local` in this folder:
 
-## Expanding the Oxlint configuration
+```env
+VITE_CODESPACE_NAME=your-codespace-name
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+When `VITE_CODESPACE_NAME` is set, the app calls endpoints like:
+
+`https://${VITE_CODESPACE_NAME}-8000.app.github.dev/api/users/`
+
+If it is not set, the app safely falls back to localhost:
+
+`http://localhost:8000/api/users/`
+
+## Run
+
+```bash
+npm install --prefix octofit-tracker/frontend
+npm run dev --prefix octofit-tracker/frontend
+```
